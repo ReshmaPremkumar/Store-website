@@ -1,0 +1,6 @@
+
+{
+  "name": "Prabha Fancy & Gifts - Timeless Tradition",
+  "description": "An elegant boutique web application featuring traditional jewelry, gifts, and an AI-powered personal shopping assistant for curated recommendations.",
+  "requestFramePermissions": ["camera"]
+}
